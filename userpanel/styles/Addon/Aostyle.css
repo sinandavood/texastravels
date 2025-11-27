@@ -1,0 +1,8 @@
+.myprofile-icon-box{
+    width: 44px;
+    height: 44px;
+    border-radius: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
